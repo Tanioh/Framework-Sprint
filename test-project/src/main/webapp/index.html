@@ -1,0 +1,94 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Test MVC Application - Sprint 1</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            max-width: 800px;
+            margin: 0 auto;
+            padding: 20px;
+            background-color: #f5f5f5;
+        }
+        .container {
+            background-color: white;
+            padding: 30px;
+            border-radius: 10px;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.1);
+        }
+        h1 {
+            color: #333;
+            text-align: center;
+        }
+        .test-links {
+            background-color: #e8f4fd;
+            padding: 20px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+        .test-links a {
+            display: block;
+            margin: 10px 0;
+            padding: 10px;
+            background-color: #007bff;
+            color: white;
+            text-decoration: none;
+            border-radius: 5px;
+            text-align: center;
+        }
+        .test-links a:hover {
+            background-color: #0056b3;
+        }
+        .info {
+            background-color: #fff3cd;
+            border: 1px solid #ffeaa7;
+            padding: 15px;
+            border-radius: 5px;
+            margin: 20px 0;
+        }
+    </style>
+</head>
+<body>
+    <div class="container">
+        <h1>🚀 Framework MVC - Sprint 1</h1>
+        <h2>Application de Test</h2>
+        
+        <div class="info">
+            <h3>✅ Objectif du Sprint 1</h3>
+            <p>Mettre en place un <strong>FrontServlet</strong> qui intercepte toutes les requêtes HTTP vers <code>/*</code> et affiche l'URL demandée.</p>
+        </div>
+        
+        <div class="test-links">
+            <h3>🧪 Liens de test pour le FrontServlet</h3>
+            <p>Cliquez sur ces liens pour tester que le FrontServlet intercepte bien les requêtes :</p>
+            
+            <a href="/test-mvc-app/abc">Test 1: /abc</a>
+            <a href="/test-mvc-app/hello">Test 2: /hello</a>
+            <a href="/test-mvc-app/world">Test 3: /world</a>
+            <a href="/test-mvc-app/test/nested">Test 4: /test/nested</a>
+            <a href="/test-mvc-app/users/123">Test 5: /users/123</a>
+            <a href="/test-mvc-app/products?category=electronics">Test 6: /products?category=electronics</a>
+        </div>
+        
+        <div class="info">
+            <h3>📋 Ce qui doit se passer</h3>
+            <ul>
+                <li>Chaque lien ci-dessus doit être intercepté par le <strong>FrontServlet</strong></li>
+                <li>Le servlet affiche l'URL demandée avec tous les détails de la requête</li>
+                <li>Peu importe l'URL tapée, elle passe par le FrontServlet</li>
+            </ul>
+        </div>
+        
+        <div class="info">
+            <h3>🏗️ Architecture du projet</h3>
+            <ul>
+                <li><strong>Framework :</strong> Packagé en JAR (mvc-framework-1.0.0-SNAPSHOT.jar)</li>
+                <li><strong>Test-project :</strong> Packagé en WAR (test-mvc-app.war)</li>
+                <li><strong>FrontServlet :</strong> Intercepte toutes les requêtes /*</li>
+            </ul>
+        </div>
+    </div>
+</body>
+</html>
